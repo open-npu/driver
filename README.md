@@ -1,5 +1,8 @@
 # Open-NPU Driver
 
+> [!IMPORTANT]
+> **This repository has moved to [xiaoyaopeng/owlet-npu/driver](https://github.com/xiaoyaopeng/owlet-npu/tree/main/driver)** (part of the unified **[Owlet NPU](https://github.com/xiaoyaopeng/owlet-npu)** monorepo). Active development continues there.
+
 Driver SDK for Open-NPU hardware accelerator — baremetal and FreeRTOS.
 
 ## Architecture
